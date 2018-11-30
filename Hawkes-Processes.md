@@ -103,3 +103,7 @@ MemeTracker http://snap.stanford.edu/memetracker/
 ### Local Low-Rank Hawkes Processes for Temporal User-Item Interactions (https://jshang2.github.io/pubs/local-low-rank.pdf)
 
 Похоже на ту статью парней из Джорджии, но от других чуваков
+
+### On Lewis’ Simulation Method for Point Processes (https://pdfs.semanticscholar.org/9fb1/0a3c2dcec939784ce208e0e7e7fda4be895c.pdf)
+
+Ogata's thinning algorithm. Его используют для генерации синтетики.
