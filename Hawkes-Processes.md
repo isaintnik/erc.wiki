@@ -107,3 +107,27 @@ MemeTracker http://snap.stanford.edu/memetracker/
 ### On Lewis’ Simulation Method for Point Processes (https://pdfs.semanticscholar.org/9fb1/0a3c2dcec939784ce208e0e7e7fda4be895c.pdf)
 
 Ogata's thinning algorithm. Его используют для генерации синтетики.
+
+07.12
+
+### SEISMIC: A Self-Exciting Point Process Model for Predicting Tweet Popularity (https://arxiv.org/pdf/1506.02594.pdf)
+KDD'15, похожий подход к моделированию популярности твита, 209 цитирований
+
+### Learning Granger Causality for Hawkes Processes(http://proceedings.mlr.press/v48/xuc16.pdf)
+Те парни на ICML'16, но что-то другое как-будто
+
+### Expecting to be HIP: Hawkes Intensity Processes for Social Media Popularity(https://dl.acm.org/citation.cfm?id=3052650, sci-hub.se/10.1145/3038912.3052650)
+WWW'17, хоть они и делают немного не то, подход похожий и звучит интересно
+Как и многие, они сами себе выбирают, что считать в качестве взаимодействия юзера и проекта, но у них акцент не на этом, а на том, для чего применяют
+
+### Feature Driven and Point Process Approaches for Popularity Prediction(https://dl.acm.org/citation.cfm?id=2983812)
+CIKM'16 Дальше абстракта не ушел, но там тоже предсказывают популярность с помощбю этих процессов
+
+### Exploring Limits to Prediction in Complex Social Systems(https://dl.acm.org/citation.cfm?id=2883001)
+WWW'16 в продолжение предыдущим исследуют ограничения предсказания популярности в твиттере. на сколько лезут в процессы Хоукса не знаю
+
+### ПРИМЕНЕНИЕ ПРОЦЕССОВ ХОУКСА ДЛЯ ПРОГНОЗИРОВАНИЯ ФИНАНСОВЫХ РИСКОВ (https://wp.hse.ru/data/2017/11/15/1161282379/WP7_2017_02_for_print.pdf)
+Внезапно раота из ВШЭ, там она побольше и можно что-то почитать про математику, но не сильно, о предположениях они конечно не пишут. Зато по завтросу "процессы Хоукса" выдача гугла завалена статьями на финансковых сайтах типа "Ученые из ВШЭ изобрели новый метод ..."
+
+### Learning Hawkes Processes from Short Doubly-Censored Event Sequences(https://arxiv.org/pdf/1702.07013.pdf)
+Статья тех парней 2017 года про цензурирование с двух сторон
