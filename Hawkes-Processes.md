@@ -131,3 +131,49 @@ WWW'16 в продолжение предыдущим исследуют огр�
 
 ### Learning Hawkes Processes from Short Doubly-Censored Event Sequences(https://arxiv.org/pdf/1702.07013.pdf)
 Статья тех парней 2017 года про цензурирование с двух сторон
+
+07.01
+
+### Learning Temporal Point Processes via Reinforcement Learning (http://papers.nips.cc/paper/8276-learning-temporal-point-processes-via-reinforcement-learning.pdf) NIPS'18
+Не совсем про то, пусть просто лежит
+
+### TIME-DEPENDENT REPRESENTATION FOR NEURAL EVENT SEQUENCE PREDICTION (https://arxiv.org/pdf/1708.00065.pdf) ICLR'18
+Все прикольно, но предсказания следующего прихода нет (а нам надо бы) и не очень убедительные эксперименты (точнее не такой сильный прорыв)
+
+### Coevolutionary Latent Feature Processes for Continuous-Time User-Item Interactions(https://papers.nips.cc/paper/6480-coevolutionary-latent-feature-processes-for-continuous-time-user-item-interactions.pdf) NIPS'16
+Усовершенствование статьи, на которую мы опираемся, причем весьма существенное
+
+### Плюсовая либа для их процессов
+Довольна старая. Подробнее в диссере https://smartech.gatech.edu/bitstream/handle/1853/55568/DU-DISSERTATION-2016.pdf)
+https://github.com/dunan/MultiVariatePointProcess
+есть реализация базовой статьи (https://github.com/dunan/MultiVariatePointProcess/blob/master/example/learning_lowrank_hawkes.cc)
+
+### Wasserstein Learning of Deep Generative Point Process Models(https://arxiv.org/pdf/1705.08051.pdf)
+Менее понятно и скорее с нейронками, где все немного не так
+
+### COEVOLVE: A Joint Point Process Model for Information Diffusion and Network Co-evolution (https://papers.nips.cc/paper/5754-coevolve-a-joint-point-process-model-for-information-diffusion-and-network-co-evolution.pdf) NIPS'15
+Первая статья про Coevolve, идея та же, но не читал
+Есть репа с реализацией https://github.com/Networks-Learning/Coevolution
+
+### Predicting User Activity Level In Point Processes With Mass Transport Equation (http://papers.nips.cc/paper/6762-predicting-user-activity-level-in-point-processes-with-mass-transport-equation.pdf) NIPS'17
+Не вчитывался, но все о том же
+
+### Deep Reinforcement Learning of Marked Temporal Point Processes (https://arxiv.org/pdf/1805.09360.pdf) NIPS'18
+Наверное не совсем о том, но пусть будет + есть код https://github.com/Networks-Learning/tpprl
+
+### Deep Coevolutionary Network: Embedding User and Item Features for Recommendation (https://arxiv.org/pdf/1609.03675.pdf) KDD'17
+Как про Coevolution'16, только засунули нейронки и снова всех уделали, причем очень хорошо
+Опираться наверное на неё надо.
+
+### Know-Evolve: Deep Temporal Reasoning for Dynamic Knowledge Graphs (https://arxiv.org/pdf/1705.05742.pdf) ICML'17
+Не читал особо, но тут кажется некоторое обобщение всего этого на динамические графы
+Есть реализация https://github.com/rstriv/Know-Evolve
+
+### Linking Micro Event History to Macro Prediction in Point Process Models (http://proceedings.mlr.press/v54/wang17f/wang17f.pdf)
+Не читал, кажется, менее релевантно, но не уверен
+
+### Joint Modeling of Event Sequence and Time Series with Attentional Twin Recurrent Neural Networks (https://arxiv.org/pdf/1703.08524.pdf) 2017
+Не читал, но вроде о том
+
+### Fake News Mitigation via Point Process Based Intervention (https://arxiv.org/pdf/1703.07823.pdf) ICML'17
+Не совсем о том
